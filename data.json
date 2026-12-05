@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T10:44:42.714836+00:00",
+  "updated": "2026-12-05T02:59:02.103106+00:00",
   "source": "TradingView pre-market gappers (america)",
-  "total_count": 3,
+  "total_count": 5,
   "columns": [
     {
       "left": "symbol",
@@ -58,10 +58,10 @@
     {
       "_ticker": "NASDAQ:EVRL",
       "symbol": "EVRL",
-      "premarket_change": 339.89547038327527,
-      "change_from_open": -2.2562792677735204,
-      "premarket_close": 2.02,
-      "premarket_volume": 37388353,
+      "premarket_change": 220.1219512195122,
+      "change_from_open": -15.358361774744033,
+      "premarket_close": 1.47,
+      "premarket_volume": 83049607,
       "float_shares_percent_current": null,
       "float_shares_outstanding_current": null,
       "market_cap_basic": 7288117,
@@ -71,28 +71,54 @@
     {
       "_ticker": "NASDAQ:EHGO",
       "symbol": "EHGO",
-      "premarket_change": 33.938461538461546,
-      "change_from_open": 18.181818181818183,
-      "premarket_close": 2.6118,
-      "premarket_volume": 337600,
+      "premarket_change": 87.69230769230771,
+      "change_from_open": -6.249999999999999,
+      "premarket_close": 3.66,
+      "premarket_volume": 16764439,
       "float_shares_percent_current": null,
       "float_shares_outstanding_current": null,
-      "market_cap_basic": 2302005,
+      "market_cap_basic": 4072776.75,
       "sector": "Distribution Services",
       "exchange.tr": "NASDAQ"
     },
     {
       "_ticker": "NASDAQ:SXTC",
       "symbol": "SXTC",
-      "premarket_change": 29.703225806451623,
-      "change_from_open": -1.2738853503184724,
-      "premarket_close": 4.0208,
-      "premarket_volume": 741698,
+      "premarket_change": 56.45161290322579,
+      "change_from_open": -27.23492723492723,
+      "premarket_close": 4.85,
+      "premarket_volume": 9058975,
       "float_shares_percent_current": null,
       "float_shares_outstanding_current": null,
-      "market_cap_basic": 2129009,
+      "market_cap_basic": 2403719.8387096776,
       "sector": "Health Technology",
       "exchange.tr": "NASDAQ"
+    },
+    {
+      "_ticker": "NASDAQ:ELPW",
+      "symbol": "ELPW",
+      "premarket_change": 36.422136422136425,
+      "change_from_open": 0,
+      "premarket_close": 1.06,
+      "premarket_volume": 13037881,
+      "float_shares_percent_current": 91.90419999999999,
+      "float_shares_outstanding_current": 854287.219722,
+      "market_cap_basic": 988014.1312741314,
+      "sector": "Producer Manufacturing",
+      "exchange.tr": "NASDAQ"
+    },
+    {
+      "_ticker": "NYSE:CHPT",
+      "symbol": "CHPT",
+      "premarket_change": 29.146919431279635,
+      "change_from_open": -14.07678244972577,
+      "premarket_close": 10.9,
+      "premarket_volume": 391464,
+      "float_shares_percent_current": 88.3475,
+      "float_shares_outstanding_current": 23721568.7925,
+      "market_cap_basic": 252393039.40758297,
+      "sector": "Producer Manufacturing",
+      "exchange.tr": "NYSE"
     }
   ]
 }
