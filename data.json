@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T05:59:18.864349+00:00",
+  "updated": "2026-12-10T09:52:17.124130+00:00",
   "source": "TradingView pre-market gappers (america)",
-  "total_count": 4,
+  "total_count": 1,
   "columns": [
     {
       "left": "symbol",
@@ -56,56 +56,17 @@
   ],
   "rows": [
     {
-      "_ticker": "NASDAQ:CRE",
-      "symbol": "CRE",
-      "premarket_change": 51.47040209273871,
-      "change_from_open": -7.2625698324022405,
-      "premarket_close": 3.59,
-      "premarket_volume": 16043951,
-      "float_shares_percent_current": 67.2817,
-      "float_shares_outstanding_current": 1102736.970745,
-      "market_cap_basic": 6686430.412218894,
+      "_ticker": "NASDAQ:LICN",
+      "symbol": "LICN",
+      "premarket_change": 51.91240875912408,
+      "change_from_open": -14.374999999999998,
+      "premarket_close": 2.0812,
+      "premarket_volume": 2205823,
+      "float_shares_percent_current": null,
+      "float_shares_outstanding_current": null,
+      "market_cap_basic": 875661.0000000001,
       "sector": "Commercial Services",
       "exchange.tr": "NASDAQ"
-    },
-    {
-      "_ticker": "NASDAQ:STAK",
-      "symbol": "STAK",
-      "premarket_change": 33.49753694581282,
-      "change_from_open": -47.13493530499076,
-      "premarket_close": 2.71,
-      "premarket_volume": 16627772,
-      "float_shares_percent_current": null,
-      "float_shares_outstanding_current": null,
-      "market_cap_basic": 14314798.034482762,
-      "sector": "Industrial Services",
-      "exchange.tr": "NASDAQ"
-    },
-    {
-      "_ticker": "NASDAQ:TWG",
-      "symbol": "TWG",
-      "premarket_change": 28.251121076233176,
-      "change_from_open": 0.34965034965035774,
-      "premarket_close": 2.86,
-      "premarket_volume": 3794189,
-      "float_shares_percent_current": null,
-      "float_shares_outstanding_current": null,
-      "market_cap_basic": 1800827.1883408069,
-      "sector": "Distribution Services",
-      "exchange.tr": "NASDAQ"
-    },
-    {
-      "_ticker": "NYSE:USNA",
-      "symbol": "USNA",
-      "premarket_change": 26.204620462046208,
-      "change_from_open": -9.387325795424665,
-      "premarket_close": 19.12,
-      "premarket_volume": 101055,
-      "float_shares_percent_current": 59.10289999999999,
-      "float_shares_outstanding_current": 10927416.9752,
-      "market_cap_basic": 318561194.91287124,
-      "sector": "Health Technology",
-      "exchange.tr": "NYSE"
     }
   ]
 }
