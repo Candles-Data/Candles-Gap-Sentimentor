@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:52:17.124130+00:00",
+  "updated": "2026-12-11T11:01:16.528092+00:00",
   "source": "TradingView pre-market gappers (america)",
   "total_count": 1,
   "columns": [
@@ -56,16 +56,16 @@
   ],
   "rows": [
     {
-      "_ticker": "NASDAQ:LICN",
-      "symbol": "LICN",
-      "premarket_change": 51.91240875912408,
-      "change_from_open": -14.374999999999998,
-      "premarket_close": 2.0812,
-      "premarket_volume": 2205823,
+      "_ticker": "NASDAQ:PASW",
+      "symbol": "PASW",
+      "premarket_change": 43.98080255965872,
+      "change_from_open": -33.78354519774012,
+      "premarket_close": 1.08,
+      "premarket_volume": 6310897,
       "float_shares_percent_current": null,
       "float_shares_outstanding_current": null,
-      "market_cap_basic": 875661.0000000001,
-      "sector": "Commercial Services",
+      "market_cap_basic": 2116539,
+      "sector": "Distribution Services",
       "exchange.tr": "NASDAQ"
     }
   ]
