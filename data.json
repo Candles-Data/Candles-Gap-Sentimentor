@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T11:01:16.528092+00:00",
+  "updated": "2026-12-12T11:20:01.035804+00:00",
   "source": "TradingView pre-market gappers (america)",
-  "total_count": 1,
+  "total_count": 4,
   "columns": [
     {
       "left": "symbol",
@@ -56,16 +56,55 @@
   ],
   "rows": [
     {
-      "_ticker": "NASDAQ:PASW",
-      "symbol": "PASW",
-      "premarket_change": 43.98080255965872,
-      "change_from_open": -33.78354519774012,
-      "premarket_close": 1.08,
-      "premarket_volume": 6310897,
-      "float_shares_percent_current": null,
-      "float_shares_outstanding_current": null,
-      "market_cap_basic": 2116539,
-      "sector": "Distribution Services",
+      "_ticker": "NASDAQ:GNLN",
+      "symbol": "GNLN",
+      "premarket_change": 178.35051546391756,
+      "change_from_open": -14.17910447761195,
+      "premarket_close": 1.35,
+      "premarket_volume": 36542054,
+      "float_shares_percent_current": 95.4226,
+      "float_shares_outstanding_current": 1024323.44196,
+      "market_cap_basic": 520630.00000000006,
+      "sector": "Finance",
+      "exchange.tr": "NASDAQ"
+    },
+    {
+      "_ticker": "NASDAQ:YSXT",
+      "symbol": "YSXT",
+      "premarket_change": 29.041916167664667,
+      "change_from_open": -31.162790697674414,
+      "premarket_close": 4.31,
+      "premarket_volume": 14315157,
+      "float_shares_percent_current": 50.224999999999994,
+      "float_shares_outstanding_current": 13412674.143749999,
+      "market_cap_basic": 94372199.11377245,
+      "sector": "Finance",
+      "exchange.tr": "NASDAQ"
+    },
+    {
+      "_ticker": "NASDAQ:XHG",
+      "symbol": "XHG",
+      "premarket_change": 27.93103448275862,
+      "change_from_open": -32.275132275132265,
+      "premarket_close": 3.71,
+      "premarket_volume": 3712432,
+      "float_shares_percent_current": 99.71220000000076,
+      "float_shares_outstanding_current": 46470494.722591,
+      "market_cap_basic": 149488991,
+      "sector": "Finance",
+      "exchange.tr": "NASDAQ"
+    },
+    {
+      "_ticker": "NASDAQ:XTLB",
+      "symbol": "XTLB",
+      "premarket_change": 27.868852459016402,
+      "change_from_open": 20.766773162939295,
+      "premarket_close": 1.56,
+      "premarket_volume": 20815688,
+      "float_shares_percent_current": 97.5376,
+      "float_shares_outstanding_current": 4247372.3296,
+      "market_cap_basic": 5748248.00188,
+      "sector": "Health Technology",
       "exchange.tr": "NASDAQ"
     }
   ]
