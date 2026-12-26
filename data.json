@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:32:45.589332+00:00",
+  "updated": "2026-12-26T01:28:42.588875+00:00",
   "source": "TradingView pre-market gappers (america)",
   "total_count": 7,
   "columns": [
@@ -64,7 +64,7 @@
       "premarket_volume": 8263600,
       "float_shares_percent_current": 96.70299999999999,
       "float_shares_outstanding_current": 91164625.784,
-      "market_cap_basic": 1063731041.9999999,
+      "market_cap_basic": 2081128834,
       "sector": "Utilities",
       "exchange.tr": "NYSE"
     },
@@ -77,7 +77,7 @@
       "premarket_volume": 57372476,
       "float_shares_percent_current": 98.24939999999998,
       "float_shares_outstanding_current": 9863453.7648,
-      "market_cap_basic": 5857863,
+      "market_cap_basic": 12047020,
       "sector": "Health Technology",
       "exchange.tr": "NASDAQ"
     },
@@ -90,7 +90,7 @@
       "premarket_volume": 12799731,
       "float_shares_percent_current": 68.93509999999999,
       "float_shares_outstanding_current": 908923.769871,
-      "market_cap_basic": 3876452,
+      "market_cap_basic": 5155417,
       "sector": "Health Technology",
       "exchange.tr": "NASDAQ"
     },
@@ -103,7 +103,7 @@
       "premarket_volume": 11172154,
       "float_shares_percent_current": 99.09689999999999,
       "float_shares_outstanding_current": 1097314.838235,
-      "market_cap_basic": 3317247,
+      "market_cap_basic": 4060971.0000000005,
       "sector": "Distribution Services",
       "exchange.tr": "NASDAQ"
     },
@@ -116,7 +116,7 @@
       "premarket_volume": 1685959,
       "float_shares_percent_current": 91.3464,
       "float_shares_outstanding_current": 31698388.303200003,
-      "market_cap_basic": 70096629,
+      "market_cap_basic": 99592732,
       "sector": "Commercial Services",
       "exchange.tr": "NASDAQ"
     },
@@ -127,9 +127,9 @@
       "change_from_open": 0.9708737864077678,
       "premarket_close": 4.12,
       "premarket_volume": 7323128,
-      "float_shares_percent_current": 88.6247,
-      "float_shares_outstanding_current": 73871080.3169,
-      "market_cap_basic": 270896173,
+      "float_shares_percent_current": 88.62469999999999,
+      "float_shares_outstanding_current": 74139879.03199999,
+      "market_cap_basic": 348008845,
       "sector": "Technology Services",
       "exchange.tr": "NASDAQ"
     },
@@ -142,7 +142,7 @@
       "premarket_volume": 6651048,
       "float_shares_percent_current": 99.93260000003515,
       "float_shares_outstanding_current": 284173.487889,
-      "market_cap_basic": 895267,
+      "market_cap_basic": 1197722,
       "sector": "Commercial Services",
       "exchange.tr": "NASDAQ"
     }
