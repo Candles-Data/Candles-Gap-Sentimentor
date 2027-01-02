@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:59:03.084966+00:00",
+  "updated": "2027-01-02T02:07:15.240913+00:00",
   "source": "TradingView pre-market gappers (america)",
   "total_count": 6,
   "columns": [
@@ -64,7 +64,7 @@
       "premarket_volume": 20179516,
       "float_shares_percent_current": 99.48700000000001,
       "float_shares_outstanding_current": 26061017.598,
-      "market_cap_basic": 15929422,
+      "market_cap_basic": 137525841,
       "sector": "Retail Trade",
       "exchange.tr": "NASDAQ"
     },
@@ -77,7 +77,7 @@
       "premarket_volume": 3535467,
       "float_shares_percent_current": null,
       "float_shares_outstanding_current": null,
-      "market_cap_basic": 1858890,
+      "market_cap_basic": 3225395,
       "sector": "Distribution Services",
       "exchange.tr": "NASDAQ"
     },
@@ -90,7 +90,7 @@
       "premarket_volume": 7246462,
       "float_shares_percent_current": 54.372699999999995,
       "float_shares_outstanding_current": 30227632.6018,
-      "market_cap_basic": 75606966,
+      "market_cap_basic": 106739243,
       "sector": "Finance",
       "exchange.tr": "NASDAQ"
     },
@@ -103,7 +103,7 @@
       "premarket_volume": 8386958,
       "float_shares_percent_current": 89.4976,
       "float_shares_outstanding_current": 1744185.612288,
-      "market_cap_basic": 7795452,
+      "market_cap_basic": 10036645,
       "sector": "Producer Manufacturing",
       "exchange.tr": "NASDAQ"
     },
@@ -116,7 +116,7 @@
       "premarket_volume": 4704236,
       "float_shares_percent_current": 60.02640000000001,
       "float_shares_outstanding_current": 658159.4628000001,
-      "market_cap_basic": 2167944,
+      "market_cap_basic": 2904624,
       "sector": "Electronic Technology",
       "exchange.tr": "NYSE Arca"
     },
@@ -129,7 +129,7 @@
       "premarket_volume": 7102997,
       "float_shares_percent_current": 62.75900000000001,
       "float_shares_outstanding_current": 2555238.9609000003,
-      "market_cap_basic": 9242339,
+      "market_cap_basic": 8590896,
       "sector": "Technology Services",
       "exchange.tr": "NASDAQ"
     }
